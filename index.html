@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090708">
+<title>For My Babe Girl — Dharinhy</title>
+<meta name="description" content="A little world made with love, just for Dharinhy.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root{--bg:#090708;--panel:#130d10;--panel2:#1a1014;--red:#8f1830;--red2:#c13a50;--gold:#d5b16d;--muted:#b7a8a8;--white:#f7eeee;--line:rgba(213,177,109,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 10%,rgba(117,17,43,.22),transparent 38%),radial-gradient(ellipse at 85% 55%,rgba(154,103,44,.10),transparent 34%),linear-gradient(135deg,#090708,#10090d 55%,#090708)}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.serif{font-family:'Cormorant Garamond',serif}.gold{color:var(--gold)}.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.68rem;color:var(--gold)}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}.section{padding:100px 0;position:relative}.section-head{text-align:center;max-width:650px;margin:0 auto 48px}.section-head h2{font:500 clamp(2.5rem,6vw,4.2rem)/.98 'Cormorant Garamond',serif;margin:15px 0}.section-head p{color:var(--muted);line-height:1.8;font-size:.94rem}
+.nav{position:fixed;z-index:20;top:0;left:0;right:0;background:rgba(9,7,8,.78);backdrop-filter:blur(16px);border-bottom:1px solid rgba(213,177,109,.12)}.nav-inner{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font:600 1.3rem 'Cormorant Garamond',serif;letter-spacing:.05em}.brand span{color:var(--gold)}.nav-links{display:flex;gap:24px;color:#d6c8c8;font-size:.76rem}.nav-links a:hover{color:var(--gold)}.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 11px;border-radius:99px}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:110px 0 80px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:min(600px,90vw);height:min(600px,90vw);border:1px solid rgba(213,177,109,.13);border-radius:50%;box-shadow:0 0 0 35px rgba(213,177,109,.025),0 0 0 70px rgba(213,177,109,.018);z-index:-1}.hero-content{max-width:820px}.hero-kicker{color:var(--gold);letter-spacing:.36em;text-transform:uppercase;font-size:.68rem}.hero h1{font:500 clamp(4.2rem,12vw,9rem)/.78 'Cormorant Garamond',serif;margin:30px 0 22px;letter-spacing:-.045em}.hero h1 em{font-weight:400;color:var(--red2)}.hero-sub{font:italic 1.35rem 'Cormorant Garamond',serif;color:#d6c6c6}.hero-note{max-width:500px;margin:22px auto 34px;color:var(--muted);line-height:1.8;font-size:.9rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--gold);padding:14px 24px;border-radius:2px;background:linear-gradient(135deg,#6e1428,#3d0d1a);color:#fff;letter-spacing:.08em;text-transform:uppercase;font-size:.68rem;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(143,24,48,.25)}.btn.secondary{background:transparent;color:var(--gold)}.hero-bottom{position:absolute;bottom:25px;left:0;right:0;color:#897b7c;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase}
+.rose{position:absolute;color:rgba(193,58,80,.17);font-size:clamp(4rem,12vw,9rem);pointer-events:none}.rose.one{top:18%;left:6%;transform:rotate(-20deg)}.rose.two{right:6%;bottom:12%;transform:rotate(20deg)}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.intro-art{min-height:420px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(143,24,48,.24),rgba(18,12,15,.85)),radial-gradient(circle at 50% 45%,rgba(213,177,109,.12),transparent 55%);display:grid;place-items:center;position:relative;overflow:hidden}.intro-art:before,.intro-art:after{content:"";position:absolute;width:72%;height:72%;border:1px solid rgba(213,177,109,.22);transform:rotate(45deg)}.intro-art:after{width:55%;height:55%;border-color:rgba(193,58,80,.35)}.art-mark{font:italic 6rem 'Cormorant Garamond',serif;color:var(--gold);z-index:1;text-shadow:0 0 35px rgba(213,177,109,.2)}.intro-copy h2{font:500 clamp(2.8rem,5vw,4.4rem)/.95 'Cormorant Garamond',serif;margin:16px 0}.intro-copy p{color:var(--muted);line-height:1.95;font-size:.94rem}.signature{font:italic 1.7rem 'Cormorant Garamond',serif;color:var(--gold);margin-top:25px}
+.storyline{max-width:760px;margin:auto;position:relative}.storyline:before{content:"";position:absolute;left:18px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--gold),var(--red),transparent)}.story-item{position:relative;padding:0 0 36px 62px}.story-item:before{content:"";position:absolute;left:12px;top:7px;width:13px;height:13px;border:1px solid var(--gold);background:var(--bg);border-radius:50%;box-shadow:0 0 0 5px rgba(213,177,109,.08)}.story-date{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}.story-item h3{font:500 1.9rem 'Cormorant Garamond',serif;margin:7px 0}.story-item p{color:var(--muted);line-height:1.8;margin:0;max-width:620px}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.memory{min-height:260px;background:linear-gradient(145deg,#211218,#100b0e);border:1px solid var(--line);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.memory:nth-child(2){transform:translateY(24px)}.memory:nth-child(3){transform:translateY(8px)}.memory img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.memory-placeholder{text-align:center;padding:20px;color:#b49b9e;z-index:1}.memory-placeholder .symbol{font:3.4rem 'Cormorant Garamond',serif;color:var(--gold);display:block}.memory-placeholder small{display:block;letter-spacing:.15em;text-transform:uppercase;font-size:.6rem;margin-top:8px}.memory-caption{position:absolute;bottom:0;left:0;right:0;padding:35px 16px 15px;background:linear-gradient(transparent,rgba(0,0,0,.85));font:italic 1.3rem 'Cormorant Garamond',serif;z-index:2}.upload-row{text-align:center;margin-top:38px}.upload-row input{display:none}.upload-label{display:inline-flex;gap:10px;align-items:center;border:1px dashed rgba(213,177,109,.5);padding:13px 18px;color:var(--gold);font-size:.75rem;cursor:pointer}.hint{color:#85787a;font-size:.72rem;margin-top:12px}
+.letter-wrap{max-width:760px;margin:auto;background:linear-gradient(145deg,#1b1115,#100b0d);border:1px solid var(--line);padding:clamp(28px,6vw,64px);position:relative}.letter-wrap:before{content:"";position:absolute;inset:10px;border:1px solid rgba(213,177,109,.10);pointer-events:none}.letter-top{text-align:center;color:var(--gold);font-size:.65rem;letter-spacing:.3em;text-transform:uppercase}.letter-wrap h3{text-align:center;font:italic 2.8rem 'Cormorant Garamond',serif;margin:20px 0 28px}.letter-body{font:1.18rem/1.9 'Cormorant Garamond',serif;color:#e0d3d3;white-space:pre-line}.letter-sign{font:italic 1.7rem 'Cormorant Garamond',serif;color:var(--gold);text-align:right;margin-top:30px}
+.surprise-box{max-width:700px;margin:auto;text-align:center;border:1px solid var(--line);padding:55px 25px;background:radial-gradient(circle at center,rgba(143,24,48,.18),transparent 70%),#100b0d}.surprise-box .lock{font-size:2.8rem}.surprise-box h3{font:500 2.8rem 'Cormorant Garamond',serif;margin:18px 0}.surprise-hidden{display:none;margin:30px auto 0;max-width:520px;color:#e4d5d5;line-height:1.9;font:1.25rem/1.8 'Cormorant Garamond',serif}.surprise-hidden.show{display:block;animation:fade .8s ease}.music-control{position:fixed;z-index:25;right:22px;bottom:22px;background:#160d11;border:1px solid var(--gold);color:var(--gold);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 30px #0008}.music-control span{font-size:1.1rem}.music-note{position:fixed;right:82px;bottom:30px;background:#160d11;border:1px solid var(--line);padding:8px 12px;color:#d7c4c4;font-size:.68rem;opacity:0;transition:.3s;pointer-events:none}.music-control:hover+.music-note{opacity:1}
+.footer{padding:45px 0 35px;text-align:center;border-top:1px solid rgba(213,177,109,.12);color:#8e7f81;font-size:.72rem;letter-spacing:.08em}.footer .heart{color:var(--red2)}
+.overlay{position:fixed;inset:0;background:rgba(5,3,4,.97);z-index:50;display:grid;place-items:center;padding:24px;transition:opacity .8s,visibility .8s}.overlay.closed{opacity:0;visibility:hidden;pointer-events:none}.envelope{text-align:center;max-width:500px}.envelope-icon{width:170px;height:125px;margin:0 auto 30px;position:relative;background:linear-gradient(145deg,#7d1730,#3d0b1b);border:1px solid var(--gold);box-shadow:0 15px 70px #000}.envelope-icon:before{content:"";position:absolute;inset:0;background:linear-gradient(34deg,transparent 49%,rgba(213,177,109,.45) 50%,transparent 51%),linear-gradient(-34deg,transparent 49%,rgba(213,177,109,.45) 50%,transparent 51%)}.seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:43px;height:43px;border-radius:50%;background:var(--gold);color:#4a1520;display:grid;place-items:center;font:italic 1.3rem 'Cormorant Garamond',serif;z-index:1}.envelope h2{font:500 3.2rem 'Cormorant Garamond',serif;margin:0 0 10px}.envelope p{color:var(--muted);line-height:1.7;margin-bottom:28px}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:20px;background:#0d090b;flex-direction:column;gap:18px;text-align:center;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu-btn{display:block}.section{padding:75px 0}.intro-grid{grid-template-columns:1fr;gap:32px}.intro-art{min-height:290px}.memories{grid-template-columns:1fr 1fr;gap:12px}.memory{min-height:210px}.memory:nth-child(2),.memory:nth-child(3){transform:none}.memory:last-child{grid-column:span 2}.hero h1{font-size:clamp(4rem,18vw,6.5rem)}.rose.one{left:-4%;top:18%}.rose.two{right:-4%;bottom:13%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="overlay" id="opening">
+  <div class="envelope">
+    <div class="envelope-icon"><div class="seal">D</div></div>
+    <div class="eyebrow">A little something for you</div>
+    <h2 class="serif">Dear Babe Girl</h2>
+    <p>Some things are too special to fit inside a message.<br>So I made you a little world of your own.</p>
+    <button class="btn" id="openSite">Open your surprise <span>✦</span></button>
+  </div>
+</div>
+<nav class="nav"><div class="wrap nav-inner">
+  <a class="brand" href="#home">D<span>♥</span></a>
+  <div class="nav-links" id="navLinks"><a href="#story">Our Story</a><a href="#memories">Memories</a><a href="#letter">Love Letter</a><a href="#surprise">Surprise</a></div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+</div></nav>
+<header class="hero" id="home">
+  <span class="rose one">✿</span><span class="rose two">❀</span>
+  <div class="hero-content reveal">
+    <div class="hero-kicker">7 December · A day made brighter</div>
+    <h1>Happy Birthday,<br><em>Dharinhy.</em></h1>
+    <div class="hero-sub">To my one and only Babe Girl</div>
+    <p class="hero-note">If I could wrap up every beautiful feeling you've ever given me, I would place it right here — just for you.</p>
+    <a class="btn" href="#letter">Read your letter <span>♡</span></a>
+  </div>
+  <div class="hero-bottom">Made with love · Just for you</div>
+</header>
+<main>
+<section class="section" id="story"><div class="wrap intro-grid">
+  <div class="intro-art reveal"><div class="art-mark">D<span style="color:#c13a50">♥</span></div></div>
+  <div class="intro-copy reveal"><div class="eyebrow">A little world for you</div><h2>To the girl who makes my world <span class="gold">beautiful.</span></h2>
+  <p>Today is all about celebrating you — your smile, your heart, your little ways of making ordinary moments feel unforgettable. This page is a small reminder that you are loved, appreciated, and worth celebrating every single day.</p>
+  <p>Scroll through our little corner. I'll keep adding our moments here, because our story deserves to be remembered.</p>
+  <div class="signature">Forever your Dhanesh ♡</div></div>
+</div></section>
+<section class="section" style="background:rgba(20,12,16,.55)"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Chapter by chapter</div><h2>Our <span class="gold">Story</span></h2><p>Every love story is made of little moments. Add your own dates and memories here as you revisit them together.</p></div>
+  <div class="storyline">
+    <div class="story-item reveal"><div class="story-date">Chapter one · The beginning</div><h3>Where our story started</h3><p>Replace this with how you first met, your first conversation, or the moment you realised she was becoming someone special.</p></div>
+    <div class="story-item reveal"><div class="story-date">A moment to remember</div><h3>One of my favourite memories</h3><p>Add a memory that always makes you smile — a date, a laugh, a little adventure, or a moment only the two of you understand.</p></div>
+    <div class="story-item reveal"><div class="story-date">Still writing our story</div><h3>And this is only the beginning</h3><p>There are still places to go, memories to make, and countless little moments waiting for us.</p></div>
+  </div>
+</div></section>
+<section class="section" id="memories"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Little pieces of forever</div><h2>Our <span class="gold">Memories</span></h2><p>A gallery for the pictures that tell our story better than words ever could. Add your favourite photos below.</p></div>
+  <div class="memories" id="memoryGrid">
+    <div class="memory"><div class="memory-placeholder"><span class="symbol">01</span>Our favourite moment<small>Photo goes here</small></div><div class="memory-caption">A moment to keep</div></div>
+    <div class="memory"><div class="memory-placeholder"><span class="symbol">02</span>Your beautiful smile<small>Photo goes here</small></div><div class="memory-caption">My favourite view</div></div>
+    <div class="memory"><div class="memory-placeholder"><span class="symbol">03</span>Us, being us<small>Photo goes here</small></div><div class="memory-caption">Just us</div></div>
+  </div>
+  <div class="upload-row"><label class="upload-label" for="photoUpload">＋ Add our photos</label><input type="file" id="photoUpload" accept="image/*" multiple><div class="hint">Choose photos to preview them here. For the public website, add the images to the project folder as explained in the setup guide.</div></div>
+</div></section>
+<section class="section" id="letter" style="background:rgba(20,12,16,.55)"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">From my heart to yours</div><h2>A <span class="gold">Love Letter</span></h2></div>
+  <article class="letter-wrap reveal"><div class="letter-top">To my Babe Girl · With all my love</div>
+    <h3>My dearest Dharinhy,</h3>
+    <div class="letter-body">Happy Birthday, my Babe Girl.
+
+I hope today reminds you how special you are. You deserve a life filled with happiness, peace, laughter, and all the beautiful things your heart wishes for.
+
+Thank you for being part of my life, for the memories we've made, and for all the little moments that mean more to me than I can explain. Even on the days when things aren't perfect, you remain someone incredibly important to me.
+
+I may not always find the perfect words, but I hope I never stop finding ways to show you how much you mean to me. I want to keep learning, growing, laughing, and making memories with you.
+
+Keep shining, keep dreaming, and never forget how loved you are.
+
+Happy Birthday once again, my girl. Here's to you, to us, and to all the chapters still waiting to be written.</div>
+    <div class="letter-sign">Yours, Dhanesh ♡</div>
+  </article>
+</div></section>
+<section class="section" id="surprise"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">One last little thing</div><h2>Your Birthday <span class="gold">Surprise</span></h2><p>Because the best part of a gift is the feeling waiting inside it.</p></div>
+  <div class="surprise-box reveal"><div class="lock">✧</div><div class="eyebrow">A message just for you</div><h3>Ready, Babe Girl?</h3><p style="color:var(--muted);line-height:1.8">There's one more thing I want you to know.</p>
+    <button class="btn" id="revealSurprise">Unlock your surprise <span>♡</span></button>
+    <div class="surprise-hidden" id="surpriseMessage">If I had to choose one person to make more memories with, laugh with, and keep choosing through every chapter of life, I'd still choose you. Today, I hope you feel celebrated not just because it's your birthday, but because you are you. I love you, Babe Girl. Happy Birthday. ♡<br><br><span class="gold">P.S. Your best chapters are still ahead of you.</span></div>
+  </div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap">Created with <span class="heart">♥</span> by Dhanesh · For Dharinhy · 7 December 2004</div></footer>
+<button class="music-control" id="musicBtn" aria-label="Play background music" title="Play background music"><span id="musicIcon">♫</span></button><div class="music-note">Original ambient melody · Tap to play / pause</div>
+<script>
+const opening=document.getElementById('opening');
+document.getElementById('openSite').addEventListener('click',()=>{opening.classList.add('closed');window.scrollTo(0,0)});
+document.getElementById('revealSurprise').addEventListener('click',()=>{document.getElementById('surpriseMessage').classList.toggle('show');document.getElementById('revealSurprise').textContent=document.getElementById('surpriseMessage').classList.contains('show')?'Keep this close to your heart ♡':'Unlock your surprise ♡'});
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('photoUpload').addEventListener('change',e=>{
+ const files=[...e.target.files];const grid=document.getElementById('memoryGrid');
+ files.forEach((file,i)=>{if(!file.type.startsWith('image/'))return;const url=URL.createObjectURL(file);const card=document.createElement('div');card.className='memory';const img=document.createElement('img');img.src=url;img.alt='Uploaded memory';const caption=document.createElement('div');caption.className='memory-caption';caption.textContent=file.name.replace(/\.[^.]+$/,'');card.append(img,caption);grid.append(card)});
+});
+/* Original, locally generated ambient notes. No external music file or copyrighted recording. */
+let audioCtx=null, master=null, playing=false, timer=null, step=0;
+const notes=[220,261.63,329.63,392,329.63,293.66,261.63,196];
+function playNote(freq,duration,when){const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(0,when);gain.gain.linearRampToValueAtTime(.055,when+.08);gain.gain.exponentialRampToValueAtTime(.001,when+duration);osc.connect(gain);gain.connect(master);osc.start(when);osc.stop(when+duration+.03)}
+function schedule(){if(!playing)return;const now=audioCtx.currentTime;playNote(notes[step%notes.length],2.1,now);if(step%4===0)playNote(notes[(step+2)%notes.length]/2,3.4,now);step++;timer=setTimeout(schedule,1450)}
+document.getElementById('musicBtn').addEventListener('click',async()=>{
+ if(!audioCtx){audioCtx=new(window.AudioContext||window.webkitAudioContext)();master=audioCtx.createGain();master.gain.value=.55;master.connect(audioCtx.destination)}
+ if(audioCtx.state==='suspended')await audioCtx.resume();
+ playing=!playing;document.getElementById('musicIcon').textContent=playing?'Ⅱ':'♫';document.getElementById('musicBtn').setAttribute('aria-label',playing?'Pause background music':'Play background music');
+ if(playing)schedule();else clearTimeout(timer);
+});
+</script>
+</body></html>
