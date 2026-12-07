@@ -25,8 +25,7 @@ Repeat for each photo. Use JPG, PNG or WebP files and keep filenames simple.
 
 ## Personalise your story and letter
 Open `index.html` in VS Code and search for:
-- `Where our story started`
-- `A moment to remember`
+- The four relationship timeline entries (15 October 2024, 15 January 2025, 25 April 2025, and 15 July 2025)
 - `My dearest Dharinhy`
 - `Yours, Dhanesh`
 - `surpriseMessage`
